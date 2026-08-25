@@ -1,0 +1,34 @@
+C:\Users\LEN0V0\AppData\Local\Temporary Projects\modul6\bin\Debug\modul6.exe.config
+C:\Users\LEN0V0\AppData\Local\Temporary Projects\modul6\bin\Debug\modul6.exe
+C:\Users\LEN0V0\AppData\Local\Temporary Projects\modul6\bin\Debug\modul6.pdb
+C:\Users\LEN0V0\AppData\Local\Temporary Projects\modul6\bin\Debug\modul6.xml
+C:\Users\LEN0V0\AppData\Local\Temporary Projects\modul6\obj\Debug\modul6.Form1.resources
+C:\Users\LEN0V0\AppData\Local\Temporary Projects\modul6\obj\Debug\modul6.Resources.resources
+C:\Users\LEN0V0\AppData\Local\Temporary Projects\modul6\obj\Debug\modul6.vbproj.GenerateResource.Cache
+C:\Users\LEN0V0\AppData\Local\Temporary Projects\modul6\obj\Debug\modul6.exe
+C:\Users\LEN0V0\AppData\Local\Temporary Projects\modul6\obj\Debug\modul6.xml
+C:\Users\LEN0V0\AppData\Local\Temporary Projects\modul6\obj\Debug\modul6.pdb
+C:\Users\LEN0V0\AppData\Local\Temporary Projects\modul6\obj\Debug\modul6.report.resources
+D:\ANTAR MUKA [KULIAH]\Prak.6\modul6\modul6\bin\Debug\modul6.exe.config
+D:\ANTAR MUKA [KULIAH]\Prak.6\modul6\modul6\obj\Debug\modul6.exe
+D:\ANTAR MUKA [KULIAH]\Prak.6\modul6\modul6\obj\Debug\modul6.xml
+D:\ANTAR MUKA [KULIAH]\Prak.6\modul6\modul6\obj\Debug\modul6.pdb
+D:\ANTAR MUKA [KULIAH]\Prak.6\modul6\modul6\bin\Debug\modul6.exe
+D:\ANTAR MUKA [KULIAH]\Prak.6\modul6\modul6\bin\Debug\modul6.pdb
+D:\ANTAR MUKA [KULIAH]\Prak.6\modul6\modul6\bin\Debug\modul6.xml
+D:\ANTAR MUKA [KULIAH]\Prak.6\modul6\modul6\obj\Debug\modul6.report.resources
+D:\ANTAR MUKA [KULIAH]\Prak.6\modul6\modul6\obj\Debug\modul6.Form1.resources
+D:\ANTAR MUKA [KULIAH]\Prak.6\modul6\modul6\obj\Debug\modul6.Resources.resources
+D:\ANTAR MUKA [KULIAH]\Prak.6\modul6\modul6\obj\Debug\modul6.vbproj.GenerateResource.Cache
+D:\ANTAR MUKA [KULIAH]\Prak.7\modul6\modul6\bin\Debug\modul6.exe.config
+D:\ANTAR MUKA [KULIAH]\Prak.7\modul6\modul6\obj\Debug\modul6.exe
+D:\ANTAR MUKA [KULIAH]\Prak.7\modul6\modul6\obj\Debug\modul6.xml
+D:\ANTAR MUKA [KULIAH]\Prak.7\modul6\modul6\obj\Debug\modul6.pdb
+D:\ANTAR MUKA [KULIAH]\Prak.7\modul6\modul6\bin\Debug\modul6.exe
+D:\ANTAR MUKA [KULIAH]\Prak.7\modul6\modul6\bin\Debug\modul6.pdb
+D:\ANTAR MUKA [KULIAH]\Prak.7\modul6\modul6\bin\Debug\modul6.xml
+D:\ANTAR MUKA [KULIAH]\Prak.7\modul6\modul6\obj\Debug\modul6.report.resources
+D:\ANTAR MUKA [KULIAH]\Prak.7\modul6\modul6\obj\Debug\modul6.Form1.resources
+D:\ANTAR MUKA [KULIAH]\Prak.7\modul6\modul6\obj\Debug\modul6.Resources.resources
+D:\ANTAR MUKA [KULIAH]\Prak.7\modul6\modul6\obj\Debug\modul6.vbproj.GenerateResource.Cache
+D:\ANTAR MUKA [KULIAH]\Prak.7\modul6\modul6\obj\Debug\modul6.pembukaan.resources
